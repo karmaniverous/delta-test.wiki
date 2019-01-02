@@ -12,6 +12,6 @@ Enterprise Test Foundation
 
 ***
 
-# Resources
+## Resources
 
-[[hqTestLite in a Nutshell]]
+[[deltaTest in a Nutshell]]
